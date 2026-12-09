@@ -1,0 +1,6 @@
+kafka-python
+flask
+python-socketio
+requests
+websocket-client
+cryptography
